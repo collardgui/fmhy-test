@@ -46,7 +46,7 @@ Source: [FMHY Non-Eng wiki](https://github.com/fmhy/FMHY/wiki/Non-Eng)
 * [⁠Purstream](https://purstream.bot/) - Movies / TV / Anime / [Status](https://purstream.wiki/)
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Movies / TV / Anime / Auto-Next / [Extensions](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)
 * [frembed](https://frembed.blog/) - Movies / TV / Anime / Dub
-* [Movix](https://movix.ninja/) - Movies / TV / Anime
+* [Movix](https://movix.taxi/), [2](https://movix.online/) - Movies / TV / Anime
 * [Miaw](https://miaw.tv/), [2](https://miaw.info/) - Movies / TV / Anime / [Discord](https://discord.gg/miawtv)
 * [dulourd](https://www.dulourd.boo/) - Movies / TV / Geoblocked
 * [⁠Bowd](https://bowdtv.com/) - Movies / TV / Live TV
@@ -118,7 +118,7 @@ Source: [FMHY Non-Eng wiki](https://github.com/fmhy/FMHY/wiki/Non-Eng)
 * [kool.to](https://kool.ws/), [huhu.to](https://huhu.to/), [vavoo.to](https://vavoo.to/) or [oha.to](https://oha.to/) - TV / Sports / European
 * [1TUbe](https://www.1tube.org/live-tv) - TV / Sports
 * [⁠isLiberty](https://isliberty.org/) - TV
-* [Live24](https://livelive24.com/), [2](https://livelive24.st/) - TV / Sports
+* [Live24](https://hesgoal.team/), [2](https://livelive24.st/) - TV / Sports
 * [⁠TVNow](https://tvnow.st/) - TV / Sports
 * [⁠Matchora](https://matchora.st/channels) - TV / Sports / [Discord](https://discord.gg/FSnRxxK733)
 * [Xumo Play](https://play.xumo.com/networks) - TV / US Only
@@ -161,6 +161,7 @@ Source: [FMHY Non-Eng wiki](https://github.com/fmhy/FMHY/wiki/Non-Eng)
 * ⭐ **[DaddyLive](https://thedaddy.li/)** / [Status](https://daddylive.pk/) / [Telegram](https://t.me/+8uBUT1-0B741NTll)
 * [StreamSports99](https://streamsports99.is) / [Mirrors](https://streamsports99.website/) / [Bypass Blocks](https://streamsports99.is/vpns) / [Discord](https://discord.gg/sUwU528aRn)
 * [OnDemand](https://ondemand.st/), [2](https://www.90minutes.pro/) - TV / Sports / [Discord](https://discord.gg/YhXCDd865K)
+* [PitSport](https://pitsport.st/)
 * [⁠Matchora](https://matchora.st/) / [Discord](https://discord.gg/FSnRxxK733)
 * [WatchSports](https://watchsports.su/)
 * [⁠Full90](https://full90.org/) / [Telegram](https://t.me/full90org) / [Discord](https://discord.gg/nZAqgx85y)
@@ -183,7 +184,6 @@ Source: [FMHY Non-Eng wiki](https://github.com/fmhy/FMHY/wiki/Non-Eng)
 * [Tap4Sport](https://tap4sport.st/) / [Status](http://tap4sport.link/)
 * [GuruXsports](https://gurux.sportsguru.st/)
 * [⁠Fantastic Soda](https://fantasticsoda.com/)
-* [StreamEast](https://streameast.ga/), [2](https://streameast.ph/), [3](https://www.streameast.cf/), [4](https://www.streameast.ch/), [5](https://v2.streameast.ga/), [6](https://www.streameast.fi/) / [Status](https://status.streamea.st/) / [Mirrors](https://v5.gostreameast.link/) / [Telegram](https://t.me/streameastmirror)
 * [FSL](https://freestreams-live1k.pk/) / [Discord](https://discord.gg/eXXJzDPchU)
 * [⁠Streami](https://streamic.st/) / [Status](https://rentry.co/Streami)
 * [SportOnTV](https://sportontv.stream/) / [Discord](https://discord.gg/YhQPSSMps2) / [Mirrors](https://sotproxy.ext.io)
@@ -199,7 +199,6 @@ Source: [FMHY Non-Eng wiki](https://github.com/fmhy/FMHY/wiki/Non-Eng)
 * [Guide TV](https://guidetv.live/) - Football
 * [NBAMonster](https://nbamonster.com/) - Basketball
 * [OnHockey](https://onhockey.tv/) - Hockey
-* [Pitsport](https://pitsport.st/) - Motorsports
 * [RacingLap](https://racinglap.net/) - Motorsports
 * [OvertakeFans](https://overtakefans.com/) - Motorsports
 * [FreeF1](https://www.freef1.online/) - Motorsports / [Discord](https://discord.com/invite/KYXHCAzhN4)
